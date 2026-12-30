@@ -1,11 +1,11 @@
 cask "conduit" do
-  version "0.9.0"
-  sha256 "e8c0782258c672eb3c254469188c80724fc2ec7dec5775c5314614a12abc36eb"
+  version "1.0.2"
+  sha256 "88fb07785ee7b5fee9d16716824781d34d824eee49a4862580abacf963c35665"
 
-  url "https://conduit.kopp-cloud.de/Conduit.#{version}.dmg"
+  url "https://github.com/Bardioc1977/conduit-releases/releases/download/v#{version}/Conduit.#{version}.dmg"
   name "Conduit"
   desc "macOS backup utility powered by rsync with scheduling, snapshots, and bidirectional sync"
-  homepage "https://conduit.kopp-cloud.de"
+  homepage "https://github.com/Bardioc1977/conduit-releases"
 
   depends_on macos: ">= :tahoe"
 
