@@ -1,6 +1,6 @@
 cask "conduit" do
-  version "1.0.2"
-  sha256 "88fb07785ee7b5fee9d16716824781d34d824eee49a4862580abacf963c35665"
+  version "1.0.3"
+  sha256 "f1835d9d827bd65a8db91972d37a694d07f392bc098624e0175f8be7ba5dbc8a"
 
   url "https://github.com/Bardioc1977/conduit-releases/releases/download/v#{version}/Conduit.#{version}.dmg"
   name "Conduit"
